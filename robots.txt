@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://beefnbrocoli.github.io./Hugo/sitemap.xml

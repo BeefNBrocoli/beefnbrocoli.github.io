@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Anthony Tran</title>
+    <link>https://beefnbrocoli.github.io./Hugo/</link>
+    <description>Recent content on Anthony Tran</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en</language>
+    <managingEditor>youremail@example.com (Anthony Tran)</managingEditor>
+    <webMaster>youremail@example.com (Anthony Tran)</webMaster>
+    <copyright>© 2026 Anthony Tran</copyright>
+    <lastBuildDate>Wed, 06 May 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://beefnbrocoli.github.io./Hugo/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title></title>
+      <link>https://beefnbrocoli.github.io./Hugo/about/</link>
+      <pubDate>Wed, 06 May 2026 00:00:00 +0000</pubDate>
+      <author>youremail@example.com (Anthony Tran)</author>
+      <guid>https://beefnbrocoli.github.io./Hugo/about/</guid>
+      <description></description>
+      
+    </item>
+    
+    <item>
+      <title>Cave Crashers</title>
+      <link>https://beefnbrocoli.github.io./Hugo/projects/cavecrashers/</link>
+      <pubDate>Wed, 08 Apr 2026 00:00:00 +0000</pubDate>
+      <author>youremail@example.com (Anthony Tran)</author>
+      <guid>https://beefnbrocoli.github.io./Hugo/projects/cavecrashers/</guid>
+      <description></description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://beefnbrocoli.github.io./Hugo/projects/cavecrashers/featured.jpg" />
+    </item>
+    
+    <item>
+      <title>The Last Call</title>
+      <link>https://beefnbrocoli.github.io./Hugo/projects/thelastcall/</link>
+      <pubDate>Tue, 08 Apr 2025 00:00:00 +0000</pubDate>
+      <author>youremail@example.com (Anthony Tran)</author>
+      <guid>https://beefnbrocoli.github.io./Hugo/projects/thelastcall/</guid>
+      <description></description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://beefnbrocoli.github.io./Hugo/projects/thelastcall/featured.jpg" />
+    </item>
+    
+    <item>
+      <title>Dino Dash</title>
+      <link>https://beefnbrocoli.github.io./Hugo/projects/dinodash/</link>
+      <pubDate>Tue, 29 Oct 2024 00:00:00 +0000</pubDate>
+      <author>youremail@example.com (Anthony Tran)</author>
+      <guid>https://beefnbrocoli.github.io./Hugo/projects/dinodash/</guid>
+      <description></description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://beefnbrocoli.github.io./Hugo/projects/dinodash/featured.jpg" />
+    </item>
+    
+  </channel>
+</rss>
